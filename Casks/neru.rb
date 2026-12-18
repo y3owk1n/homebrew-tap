@@ -1,9 +1,9 @@
 cask "neru" do
   arch arm: "arm64", intel: "amd64"
 
-  version "1.64.0"
-  sha256 arm:   "0edc550e466c3ab29071c10a87cbde8024bacb503c035359ac514a8459329e4e",
-         intel: "4a70ad1d2d10cd37e68025b9021df56278752a75522990cbbd5c1c655fded0c3"
+  version "1.65.0"
+  sha256 arm:   "6e03bf7acf0df134bfb2d2209876b8e246024601715050b482452b087890e5e9",
+         intel: "ab34eee0d0a7f611b5db7930e1dc35916c772521349a9fe3d4e9953b0a44a925"
 
   url "https://github.com/y3owk1n/neru/releases/download/v#{version}/neru-darwin-#{arch}.zip"
   name "Neru"
