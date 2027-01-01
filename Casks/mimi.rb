@@ -1,9 +1,9 @@
 cask "mimi" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.23.1"
-  sha256 arm:   "305d3053f5977170b3b857cd15e7b04542bbed1d876fb8362e57fd5c7c961faf",
-         intel: "8a90c27c4aac35f900f6d8e5402de4be50b34b1dc87aef8e95915bbd6162c48d"
+  version "0.24.0"
+  sha256 arm:   "bae88b7e99ac30fdfc2cb2ee3d3a31895eaf138804a8ce3ec5c12bdd1fa15568",
+         intel: "f06da47049f81cdf8c8a60782640197266f9e741a5657cea3a47e7fa9743305d"
 
   url "https://github.com/y3owk1n/mimi/releases/download/v#{version}/mimi-darwin-#{arch}.zip"
   name "Mimi"
